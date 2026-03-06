@@ -1,0 +1,95 @@
+#+TITLE: Test Habits
+
+* TODO Exercise daily
+  DEADLINE: <2024-06-15 Sat .+1d>
+  :PROPERTIES:
+  :ID: habit-exercise-daily
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 7d
+  :OWH_REPETITIONS_REQUIRED: 5
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 10:00]
+  - State "DONE"       from "TODO"       [2024-06-13 Thu 09:30]
+  - State "DONE"       from "TODO"       [2024-06-12 Wed 11:00]
+  - State "DONE"       from "TODO"       [2024-06-10 Mon 08:45]
+  :END:
+
+* TODO Meditate
+  DEADLINE: <2024-06-15 Sat .+1d>
+  :PROPERTIES:
+  :ID: habit-meditate
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 3d
+  :OWH_REPETITIONS_REQUIRED: 2
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 07:00]
+  :END:
+
+* TODO Regular todo without habit
+  :PROPERTIES:
+  :ID: regular-todo-no-habit
+  :END:
+
+* TODO Habit with midnight completions
+  DEADLINE: <2024-06-15 Sat .+1d>
+  :PROPERTIES:
+  :ID: habit-midnight-test
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 7d
+  :OWH_REPETITIONS_REQUIRED: 3
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-15 Sat 00:00]
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 00:00]
+  - State "DONE"       from "TODO"       [2024-06-13 Thu 10:00]
+  :END:
+
+* TODO Habit with normal time completion for comparison
+  DEADLINE: <2024-06-15 Sat .+1d>
+  :PROPERTIES:
+  :ID: habit-normal-time-test
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 7d
+  :OWH_REPETITIONS_REQUIRED: 3
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-15 Sat 10:00]
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 10:00]
+  - State "DONE"       from "TODO"       [2024-06-13 Thu 10:00]
+  :END:
+
+* TODO Habit crossing DST boundary
+  DEADLINE: <2024-01-15 Mon .+1d>
+  :PROPERTIES:
+  :ID: habit-dst-test
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 7d
+  :OWH_REPETITIONS_REQUIRED: 3
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-15 Sat 00:00]
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 00:00]
+  - State "DONE"       from "TODO"       [2024-06-13 Thu 10:00]
+  - State "DONE"       from "TODO"       [2024-03-01 Fri 10:00]
+  :END:
+  This habit has completions spanning the DST transition (March 10, 2024).
+  The earliest completion is March 1 (PST), latest is June 15 (PDT).
+  Without proper calendar arithmetic, assessment boundaries would drift by 1 hour.
+
+* TODO Newly started habit
+  DEADLINE: <2024-06-15 Sat .+1d>
+  :PROPERTIES:
+  :ID: habit-newly-started
+  :OWH_ASSESSMENT_INTERVAL: 1d
+  :OWH_WINDOW_DURATION: 7d
+  :OWH_REPETITIONS_REQUIRED: 6
+  :OWH_RESET_TIME: 2024-06-14
+  :END:
+  :LOGBOOK:
+  - State "DONE"       from "TODO"       [2024-06-14 Fri 12:00]
+  :END:
+  This habit started on 2024-06-14 (one day before test date) and has a completion
+  on the start date. The graph should include the start date when requesting
+  preceding intervals. Tests the off-by-one boundary condition for habit start dates.
